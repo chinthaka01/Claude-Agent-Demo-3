@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		306CF8902F6A0B4A00269259 /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = 306CF88F2F6A0B4A00269259 /* README.md */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		3034299E2F69DEE200151226 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,6 +31,7 @@
 		303429902F69DEE100151226 /* Claude Agent Demo 3.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Claude Agent Demo 3.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		3034299D2F69DEE200151226 /* Claude Agent Demo 3Tests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Claude Agent Demo 3Tests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 		303429A72F69DEE200151226 /* Claude Agent Demo 3UITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Claude Agent Demo 3UITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		306CF88F2F6A0B4A00269259 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -79,6 +84,7 @@
 				303429A02F69DEE200151226 /* Claude Agent Demo 3Tests */,
 				303429AA2F69DEE200151226 /* Claude Agent Demo 3UITests */,
 				303429912F69DEE100151226 /* Products */,
+				306CF88F2F6A0B4A00269259 /* README.md */,
 			);
 			sourceTree = "<group>";
 		};
@@ -212,6 +218,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				306CF8902F6A0B4A00269259 /* README.md in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
